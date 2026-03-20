@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "torchdefense",
+  "version": "${version}",
+  "name": "Torch Defense",
+  "description": "A Fabric mod scaffold for Torch Defense.",
+  "authors": [
+    "Your Name"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.torchdefense.TorchDefenseMod"
+    ]
+  },
+  "mixins": [
+    "torchdefense.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

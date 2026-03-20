@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "torchdefense:block/defense_torch"
+    }
+  }
+}
